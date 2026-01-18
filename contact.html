@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Guru Construction</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+<header>
+<div class="container">
+    <h2>Guru Construction</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</div>
+</header>
+
+<section>
+<h2>Contact Us</h2>
+<form onsubmit="return sendWhatsApp()">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="text" id="phone" placeholder="Phone Number" required>
+    <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send via WhatsApp</button>
+</form>
+
+<div style="text-align:center;margin-top:20px;">
+<p>Or contact us directly:</p>
+<p>📞 +91 99999 99999 | 📧 info@guruconstruction.com</p>
+</div>
+</section>
+
+<footer>
+&copy; 2026 Guru Construction. All Rights Reserved.
+</footer>
+</body>
+</html>
